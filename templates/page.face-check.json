@@ -1,0 +1,14 @@
+{
+  "sections": {
+    "main": {
+      "type": "faceseek-widget",
+      "settings": {
+        "heading": "How identity verification works",
+        "widget": "ai"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}
